@@ -15,4 +15,6 @@
 ### Bovenaan: schietplek (de speler richt en vuurt)
 ### Midden: ballen en muren
 ### 	Onderaan: modder 
-#![foto van de startscène](<img width="1028" height="663" alt="begin game demo" src="https://github.com/user-attachments/assets/814f94d8-4635-4790-aa84-fd13c1e157ef" />)
+#![foto van de startscène](<img width="1028" height="663" alt="begin game demo" src="https://github.com/user-attachments/assets/9430549d-34f0-4bbb-a731-f49468e2b554" />)
+
+
