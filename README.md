@@ -1,4 +1,4 @@
-# Titel: Fantasy Hootie fruity 
+# Titel: Fantasy World 
 ## Voortgang
 ### Week 1
 ## Genre: Physics-based arcade puzzelgame
