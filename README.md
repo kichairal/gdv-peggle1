@@ -3,17 +3,18 @@
 ### Week 1
 ## Genre: Physics-based arcade puzzelgame
 ## Beschrijving
-### De speler schiet een zo veel mogelijk ballen .
+### een leuke fantasie themed game waar bij je steeds een bepaald aantal punten moet bereiken om het level te behalen 
+### De speler haalt de hele tijd een bepaal aantal  .
 ## Gameplaykern
-### 	Bal: een bal
-### 	Targets / bumps: muren en andere ballen
-### 	Score: punten emoij veranderd van emotie
-### 	Doel: maak de emoij blij
+### Bal: slijmpjes
+### Targets / bumps: muren en andere slimes die moeilijker zijn om weg te halen 
+### Score: de balk word de heletijd gevuld als je punten scord hoe meer punten hoe meer de balk gevuld is 
+### Doel: maak de balk vol
 ## Stijl en sfeer
 ### Fantasy aesthetic 
 ## Structuur van het level
 ### Bovenaan: schietplek (de speler richt en vuurt)
-### Midden: ballen en muren
+### Midden: slijmpjes en muren
 ### 	Onderaan: modder 
 # Gameplaykern
 ### Bal: wat is de bal in jouw thema. = fantasie
@@ -21,11 +22,12 @@
 ### Score: wanneer en hoeveel krijg je punten. = normale groene is 250 de gouden 1000
 ### Doel: wat is een geslaagde beurt of level.= als je ballen hebt geraakt 
 #![foto van de startscène]<img width="1028" height="663" alt="begin game demo" src="https://github.com/user-attachments/assets/cd9b0a82-0add-47fc-8209-741abc5ab564" />
+# week 2
 ### Welk spel heb je onderzocht? = bubble shooter en nog een andere met een paard
 ### Wat is het doel van het spel? = een bepaald aantal punten halen
-### Hoe werkt de gameplay? Welke mechanics worden gebruikt?
-
-Hoe ziet het speelveld eruit?
-Wat maakt het spel leuk of uitdagend?
-Welke onderdelen wil je gebruiken als inspiratie voor je eigen spel?
+### Hoe werkt de gameplay? = De speler richt het kanon in het midden bovenaan het scherm met een stippellijn en schiet vervolgens een kleine, middelgrote of grote metalen bal naar beneden in een speelveld dat bestaat uit ballen en balken van verschillende kleuren. Als hun projectiel een bal of balk raakt, geeft deze punten of andere beloningen, verandert van uiterlijk en verdwijnt dan uit het veld.
+### Welke mechanics worden gebruikt? = muren en een grote slak
+### Hoe ziet het speelveld eruit? = in het bos met een grote slak
+### Wat maakt het spel leuk of uitdagend? ze maken het steeds moeilijker om die punten te behalen
+### Welke onderdelen wil je gebruiken als inspiratie voor je eigen spel? = dat je een bepaald aantal punten moet halen
 
