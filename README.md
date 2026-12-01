@@ -30,4 +30,7 @@
 ### Hoe ziet het speelveld eruit? = in het bos met een grote slak
 ### Wat maakt het spel leuk of uitdagend? ze maken het steeds moeilijker om die punten te behalen
 ### Welke onderdelen wil je gebruiken als inspiratie voor je eigen spel? = dat je een bepaald aantal punten moet halen
+# inspiratie foto #
+#![foto inspiratie]<img width="1035" height="652" alt="inspiratie peggle bubble shooter" src="https://github.com/user-attachments/assets/5c81613c-f1a4-485b-83be-2f03fc03bae1" /> 
+
 
