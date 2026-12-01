@@ -15,6 +15,11 @@
 ### Bovenaan: schietplek (de speler richt en vuurt)
 ### Midden: ballen en muren
 ### 	Onderaan: modder 
+# Gameplaykern
+### Bal: wat is de bal in jouw thema. = fantasie
+### Targets of bumps: wat raakt de bal. = slijmpjes
+### Score: wanneer en hoeveel krijg je punten. = normale groene is 250 de gouden 1000
+### Doel: wat is een geslaagde beurt of level.= als je ballen hebt geraakt 
 #![foto van de startscène](<img width="1028" height="663" alt="begin game demo" src="https://github.com/user-attachments/assets/9430549d-34f0-4bbb-a731-f49468e2b554" />)
 
 
