@@ -1,4 +1,3 @@
-<img width="1918" height="874" alt="ball opdracht 2 1 gdv" src="https://github.com/user-attachments/assets/cd0dd433-7e0b-4e6e-a5fd-0e08cd482b7a" />
 # Titel: Fantasy World 
 ## Voortgang
 ### Week 1
@@ -35,5 +34,5 @@
 #![foto inspiratie]<img width="1035" height="652" alt="inspiratie peggle bubble shooter" src="https://github.com/user-attachments/assets/5c81613c-f1a4-485b-83be-2f03fc03bae1" /> 
 # inspiratie foto 2 #
 #![foto inspiratie 2 ]<img width="528" height="396" alt="horse peggle game inspo" src="https://github.com/user-attachments/assets/d2d2f482-297b-495a-b1a1-83db469247a2" />
-
+[opdracht 2.1]<img width="1918" height="874" alt="ball opdracht 2 1 gdv" src="https://github.com/user-attachments/assets/cd0dd433-7e0b-4e6e-a5fd-0e08cd482b7a" />
 
