@@ -35,4 +35,4 @@
 # inspiratie foto 2 #
 #![foto inspiratie 2 ]<img width="528" height="396" alt="horse peggle game inspo" src="https://github.com/user-attachments/assets/d2d2f482-297b-495a-b1a1-83db469247a2" />
 [opdracht 2.1]<img width="1918" height="874" alt="ball opdracht 2 1 gdv" src="https://github.com/user-attachments/assets/cd0dd433-7e0b-4e6e-a5fd-0e08cd482b7a" />
-
+### hier heb ik een bal gemaakt die tegen iets aan komt 
