@@ -21,7 +21,7 @@
 ### Targets of bumps: wat raakt de bal. = slijmpjes
 ### Score: wanneer en hoeveel krijg je punten. = normale groene is 250 de gouden 1000
 ### Doel: wat is een geslaagde beurt of level.= als je ballen hebt geraakt 
-#![foto van de startscène]<img width="1028" height="663" alt="begin game demo" src="https://github.com/user-attachments/assets/cd9b0a82-0add-47fc-8209-741abc5ab564" />
+#![foto van de startscène] <img width="1206" height="777" alt="745CCA05-E078-49F9-B3F6-E42D989D7CBB" src="https://github.com/user-attachments/assets/184a7158-bfe2-4aa8-8902-075f76791d6a" />
 # week 2
 ### Welk spel heb je onderzocht? = bubble shooter en nog een andere met een paard
 ### Wat is het doel van het spel? = een bepaald aantal punten halen
