@@ -6,7 +6,7 @@
 ### een leuke fantasie themed game waar bij je steeds een bepaald aantal punten moet bereiken om het level te behalen 
 ### De speler haalt de hele tijd een bepaal aantal  .
 ## Gameplaykern
-### Bal: slijmpjes
+### Bal: cortis spike ball
 ### Targets / bumps: muren en andere slimes die moeilijker zijn om weg te halen 
 ### Score: de balk word de heletijd gevuld als je punten scord hoe meer punten hoe meer de balk gevuld is 
 ### Doel: maak de balk vol
