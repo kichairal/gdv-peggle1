@@ -35,6 +35,6 @@
 # inspiratie foto 2 #
 #![foto inspiratie 2 ]<img width="528" height="396" alt="horse peggle game inspo" src="https://github.com/user-attachments/assets/d2d2f482-297b-495a-b1a1-83db469247a2" />
 [opdracht 2.1]<img width="1918" height="874" alt="ball opdracht 2 1 gdv" src="https://github.com/user-attachments/assets/cd0dd433-7e0b-4e6e-a5fd-0e08cd482b7a" />
-### hier heb ik een bal gemaakt die tegen iets aan komt 
-## hier heb ik dat ding gemaakt die dingen schieten
-#![gif opdracht ballen schieten]<img width="800" height="321" alt="opdracht balletjes gdv gif" src="https://github.com/user-attachments/assets/d81865d3-5c93-49c1-a281-b572a6961fb9" />
+### 2.2 Aim, Shoot en Line 
+#![gif opdracht ballen schieten]<img width="1090" height="442" alt="ster gif gdv" src="https://github.com/user-attachments/assets/6bff0c9a-73d5-4bd8-83aa-0a12a23de9a0" />
+### hier heb ik die lijn gemaakt die laat zien waar je naar richt 
