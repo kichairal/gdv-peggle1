@@ -38,3 +38,7 @@
 ### 2.2 Aim, Shoot en Line 
 #![gif opdracht ballen schieten]<img width="1090" height="442" alt="ster gif gdv" src="https://github.com/user-attachments/assets/6bff0c9a-73d5-4bd8-83aa-0a12a23de9a0" />
 ### hier heb ik die lijn gemaakt die laat zien waar je naar richt 
+### 3.1 Week 3 – Score Manager
+[opdracht 3.1]<img width="800" height="348" alt="scoremanager gif" src="https://github.com/user-attachments/assets/8de8a99f-ed19-450e-b097-01549e695351" />
+### ik heb hier een scoremanager gemaakt die aan geeft wanneer je punten scoort en dat bij houd
+
